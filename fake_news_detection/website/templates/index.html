@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fake News Detection System</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+<div class="app">
+    <header>
+        <h1>🧠 Fake News Detection</h1>
+        <p>AI-powered system to identify fake and real news instantly</p>
+    </header>
+
+    <main>
+        <form class="news-form" method="POST">
+            <label>Paste News Article</label>
+            <textarea 
+                name="message"
+                placeholder="Enter news content here..." 
+                required></textarea>
+
+            <button type="submit">Analyze News</button>
+        </form>
+
+        {% if result %}
+        <div class="result {{ label_class }}">
+            {{ result }}
+        </div>
+        {% endif %}
+    </main>
+</div>
+
+<footer>
+    <p>Fake News Detection System</p>
+</footer>
+
+</body>
+</html>
